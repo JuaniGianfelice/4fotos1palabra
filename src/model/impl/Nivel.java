@@ -10,7 +10,6 @@ public class Nivel {
     private Palabra palabraCorrecta;
     private Imagen[] imagenes;
 
-    // Constructor que recibe descripciones y rutas de imagen
     public Nivel(String pista, String ayuda, String palabra, String[] descripciones, String[] rutas) {
         this.pista = pista;
         this.ayuda = ayuda;
@@ -37,7 +36,6 @@ public class Nivel {
         return palabraCorrecta.esCorrecta(respuesta);
     }
 
-    // Crear niveles de ejemplo
     public static List<Nivel> crearNiveles(String dificultad) {
         List<Nivel> lista = new ArrayList<>();
 

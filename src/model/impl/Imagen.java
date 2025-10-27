@@ -16,10 +16,9 @@ public class Imagen {
     public String getDescripcion() {
         return descripcion;
     }
-
-    // Devuelve un ImageIcon escalado
+    
     public ImageIcon getIcon() {
-        ImageIcon originalIcon = new ImageIcon(rutaArchivo); // ruta relativa al proyecto
+        ImageIcon originalIcon = new ImageIcon(rutaArchivo);
         Image scaled = originalIcon.getImage().getScaledInstance(350, 300, Image.SCALE_SMOOTH);
         return new ImageIcon(scaled);
 
